@@ -1,0 +1,16 @@
+:root { --paper:#f6f0e1; --ink:#2b2118; --accent:#7a2e1f; --rule:#c9b99a; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:18px/1.65 Georgia, "Iowan Old Style", serif; }
+.masthead { text-align:center; padding:2.5rem 1rem 1.5rem; border-bottom:3px double var(--rule); }
+.brand { display:inline-block; transform:rotate(-1.5deg); font:700 2.4rem/1 "Courier New", monospace; letter-spacing:.2em; color:var(--accent); text-decoration:none; border:3px solid var(--ink); padding:.4rem 1rem; }
+.tag { font-style:italic; margin:.8rem 0 0; }
+main { max-width:42rem; margin:0 auto; padding:2rem 1.2rem; }
+.posts { list-style:none; padding:0; }
+.posts li { margin:0 0 2rem; padding:1rem 1.2rem; background:#fffaf0; border:1px solid var(--rule); box-shadow:3px 3px 0 var(--rule); }
+.posts li:nth-child(odd) { transform:rotate(-.4deg); } .posts li:nth-child(even) { transform:rotate(.35deg); }
+.posts a { font-size:1.3rem; color:var(--accent); font-weight:700; }
+.date, .meta { display:block; font:.8rem "Courier New", monospace; color:#6b5a45; }
+.post h1 { line-height:1.2; transform:rotate(-.6deg); }
+.post blockquote { border-left:4px solid var(--accent); margin-left:0; padding-left:1rem; font-style:italic; }
+a { color:var(--accent); }
+footer { text-align:center; font:.8rem "Courier New", monospace; padding:2rem; border-top:3px double var(--rule); }
